@@ -454,14 +454,25 @@ footer .bold {
   }
 }
 @media (max-width: 743px){
+  header {
+      padding-bottom: 15px;
+  }
   .navcontainer2 {
       height: auto;
+  }
+  .navcontainer1 {
+      padding-top: 22px;
   }
   .zoekbalkcontainer2 {
       display: none;
   }
+  .containerbuttonsresponsive {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
   #containerbuttons {
       display: flex;
+      margin-bottom: 18px;
   }
   footer .extralinks {
     flex-direction: column;
