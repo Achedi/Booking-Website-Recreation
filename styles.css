@@ -207,6 +207,9 @@ span.vergrootglas {
     padding-top: 6px;
     padding-left: 4px;
 }
+.containerbuttonsresponsive span.cbrAlles {
+    padding-top: 6px;
+    }
 #containerbuttons {
     border: 1px solid darkgrey;
     border-radius: 23px;
@@ -229,11 +232,12 @@ span.vergrootglas {
 .mainContainer .imagesectionrow {
     display: flex;
     flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0.94%;
 }
 .mainContainer .mainRowcontainer {
-    max-width: 1362px;
-    width: 1362px;
-    margin-left: 34px;
+    width: 89%;
+
 }
 .topthing i.fa-solid.fa-chevron-left, .topthing i.fa-solid.fa-chevron-right {
     position: relative;
@@ -314,18 +318,23 @@ div#imagesectionrow1 img
     width: 153px;
 }
 .imagesectionrow .imagesection2column {
-    padding-right: 14px;
     padding-bottom: 24px;
 }
 .imagesectionrow .imagesection1column {
-    padding-right: 10px;
     padding-bottom: 24px;
 }
 .mainRowcontainer .imagesectionrow {
     padding-top: 22px;
 }
+.mainRowcontainer .imagesectionrow .image1 {
+    text-align: center;
+}
+.mainContainer div#imagesectionrow1 {
+    gap: 1%!important;
+}
 .imagesectionrow .image2 {
     padding-top: 4px;
+    text-align: center;
 }
 .paddingbottom {
   padding-bottom: 50px;
@@ -400,8 +409,10 @@ footer .extralinks .kolom span {
 footer .bold {
   font-weight: bold;
 }
-@media (max-width: 1340px){
-
+@media (max-width: 1521.60px){
+  .topthingright {
+    display: none; 
+  }
 }
 @media (max-width: 1180px){
   .navcenterbox span {
@@ -432,6 +443,42 @@ footer .bold {
   }
   footer .uitstapjes .plekken2 {
     display: flex;
+  }
+}
+@media (max-width: 553px) {
+  .mainContainer .imagesectionrow {
+    justify-content: space-around;
+  }
+}
+@media screen and (max-width: 550px) {
+  .mainContainer .mainRowcontainer {
+    width: 89%;
+  }
+  .mainContainer div#topthing1 {
+    padding-top: 34px;
+    width: 100%!important;
+    padding-bottom: 29px;
+  }
+    .mainContainer .topthing {
+    width: 100%!important;
+    padding-bottom: 29px;
+  }
+  .topthing {
+    display: flex;
+    justify-content: center;
+  }
+  .topthing:nth-child(n + 2) {
+    padding-top: 0px!important;
+  }
+  .topthingleft {
+    font-size: x-large;
+    font-weight: bolder;
+  }
+  div#imagesectionrow1 img {
+    max-width: 500px;
+    width: 120px;
+    height: 112px;
+    border-radius: 21px;
   }
 }
 @media (max-width: 812px) {
