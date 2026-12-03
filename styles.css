@@ -204,12 +204,10 @@ span.vergrootglas {
     width: 22px;
 }
 .containerbuttonsresponsive span.cbrAlles {
-    padding-top: 6px;
+    padding-top: 5px;
     padding-left: 4px;
 }
-.containerbuttonsresponsive span.cbrAlles {
-    padding-top: 6px;
-    }
+
 #containerbuttons {
     border: 1px solid darkgrey;
     border-radius: 23px;
@@ -526,5 +524,10 @@ footer .bold {
   }
   footer .extralinks .streep {
   display:flex;
+  }
+}
+@media screen and (min-width: 414px) and (max-width: 415px) {
+  .mainContainer .imagesectionrow {
+    gap: 1.2%;
   }
 }
